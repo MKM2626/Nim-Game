@@ -1,1 +1,1 @@
-This is a simple game I had to make for one of my uni assignments. Its a TUI python game, where there are 4 rows of sticks containing 1, 3, 5, 7, in that order. You play against an algorithm, called the CPU, the player that takes the last stick is considered to loser of that game.
+This is a python file that can be run on its on.
